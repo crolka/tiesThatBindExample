@@ -1,0 +1,10 @@
+spec:
+  name: tiesThatBindExample
+  services:
+  - environment_slug: python
+    git:
+      branch: main
+      repo_clone_url: https://crolka/tiesThatBindExample.git
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    name: tiesThatBindExample
